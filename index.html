@@ -132,7 +132,7 @@ nav.show{opacity:1;}
 .areas-wrap{background:var(--bg);padding:100px 0;}
 .areas-inner{max-width:1200px;margin:0 auto;padding:0 64px;}
 .areas-cards{position:relative;height:320px;margin-top:48px;}
-.area-card{position:absolute;inset:0;background:var(--white);border:1px solid var(--border);border-radius:16px;padding:48px;display:flex;flex-direction:column;justify-content:center;opacity:0;transform:translateY(20px);transition:opacity 0.6s ease,transform 0.6s ease;pointer-events:none;}
+.area-card{position:absolute;inset:0;background:var(--white);border:1px solid var(--border-strong);border-radius:16px;padding:48px;display:flex;flex-direction:column;justify-content:center;opacity:0;transform:translateY(20px);transition:opacity 0.6s ease,transform 0.6s ease;pointer-events:none;box-shadow:0 8px 40px rgba(14,21,32,0.08);}
 .area-card.active{opacity:1;transform:translateY(0);pointer-events:auto;}
 .area-card-num{font-family:'Cormorant Garamond',serif;font-size:72px;font-weight:300;color:rgba(26,47,82,0.08);font-style:italic;line-height:1;margin-bottom:12px;}
 .area-card h3{font-family:'Cormorant Garamond',serif;font-size:clamp(28px,3.5vw,44px);color:var(--ink);margin-bottom:12px;}
@@ -338,11 +338,11 @@ footer{background:var(--ink);padding:36px 64px;}
 
 <!-- PRACTICE AREAS -->
 <div class="areas-wrap" id="areas">
-  <div class="areas-inner">
-    <div class="areas-eyebrow reveal">Practice Areas</div>
-    <h2 class="areas-h2 reveal">If you were hurt,<br><em>I want to hear from you.</em></h2>
-    <p class="areas-sub reveal">Nik handles the full range of personal injury cases across Atlanta and the metro area.</p>
-    <div class="areas-cards reveal" id="areasCards">
+  <div class="areas-inner reveal">
+    <div class="areas-eyebrow">Practice Areas</div>
+    <h2 class="areas-h2">If you were hurt,<br><em>I want to hear from you.</em></h2>
+    <p class="areas-sub">Nik handles the full range of personal injury cases across Atlanta and the metro area.</p>
+    <div class="areas-cards" id="areasCards">
       <div class="area-card active" data-area="0">
         <div class="area-card-num">01</div>
         <h3>Car Accidents</h3>
